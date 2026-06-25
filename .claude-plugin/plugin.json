@@ -1,0 +1,14 @@
+{
+  "name": "image-toolkit-new",
+  "displayName": "Image Toolkit",
+  "version": "1.0.0",
+  "description": "Image processing plugin for Claude Code — crop, rotate, and grayscale conversion with automated validation hooks",
+  "author": {
+    "name": "hurricaneweb3",
+    "email": "wjluo57@gmail.com"
+  },
+  "homepage": "https://github.com/nft-maker-one/image-toolkit1",
+  "repository": "https://github.com/nft-maker-one/image-toolkit1",
+  "license": "MIT",
+  "keywords": ["image", "processing", "crop", "rotate", "grayscale", "pillow"]
+}

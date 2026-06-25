@@ -1,0 +1,16 @@
+{
+  "description": "Image toolkit hooks — validate image outputs after write operations",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/validate-image.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}
